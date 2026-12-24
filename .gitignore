@@ -1,0 +1,4 @@
+*.o
+*.dll
+!patch/mdraw.dll
+.DS_Store
